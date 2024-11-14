@@ -1,1 +1,1 @@
-Peer Phishing Instructions
+Peer Phishing Page
