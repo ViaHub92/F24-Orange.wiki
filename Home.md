@@ -30,5 +30,3 @@ Table of Contents-
 [[References|References]]
 
 [[Student Dashboard|Student Dashboard]]
-
-...
