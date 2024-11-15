@@ -16,11 +16,19 @@ Table of Contents-
 [[Account Creation|Account Creation]]
 
 [[Admin Page|Admin Page]]
+
 [[Glossary & Definitions|Glossary & Definitions]]
+
 [[Inbox|Inbox]]
+
 [[Instructor Dashboard|Instructor Dashboard]]
+
 [[Login|Login]]
+
 [[Peer Phishing|Peer Phishing]]
+
 [[References|References]]
+
 [[Student Dashboard|Student Dashboard]]
+
 ...
