@@ -1,3 +1,7 @@
+**Authors:** Ethan Barnes
+
+***
+
 Glossary
 
 * Spear Phishing - A type of phishing involving personalization and targeting a specific individual. 
