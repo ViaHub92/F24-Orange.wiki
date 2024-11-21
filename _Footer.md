@@ -1,1 +1,1 @@
-<center>[[Home|Home]]</center>
+<center> [[Home|Home]] </center>
