@@ -1,1 +1,1 @@
-<center> [[Home|Home]] </center>
+<div align="center">[[Home|Home]]</div>
