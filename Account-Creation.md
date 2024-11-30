@@ -20,4 +20,5 @@ The student questionnaire will be filled out by all signing up student users. It
 
 Instructor Creation:
 Instructor sign up follows a similar pattern to student creation, but no questionnaire or course is selected here.
+
 ![image](https://github.com/user-attachments/assets/d13591d1-29aa-43dc-a1ef-fa90b984af4b)
