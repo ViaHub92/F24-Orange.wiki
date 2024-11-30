@@ -13,7 +13,7 @@ Students will sign up for Phisecure by selecting themselves as a Student and fil
 
 
 Student Questionnaire:
-The student questionnaire will be filled out by all signing up student users. It includes questions about their experience with phishing and practices. For example, do they change passwords frequently? This questionnaire is made to help us better send the student fake phishing templates that can best teach educate them about phishing attacks.
+The student questionnaire will be filled out by all signing up student users. It includes questions about their experience with phishing and practices. For example, do they change passwords frequently? This questionnaire is made to help us better send the student fake phishing templates that can best educate them about phishing attacks.
 
 ![image](https://github.com/user-attachments/assets/33c36e33-479f-474b-b249-94278f3abde3)
 
