@@ -13,7 +13,7 @@ The questionnaire collects essential information about the student to create a p
 
 ## 2. Questionnaire Fields
 
-The questionnaire may include the following fields to gather the necessary information for generating the student profile:
+The questionnaire includes the following fields to gather the necessary information for generating the student profile:
 
   
 ### 2.1 Behavioral Information
