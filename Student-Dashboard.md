@@ -21,7 +21,8 @@ The pie chart will clearly differentiate each section with distinct colors, maki
 The **Risk Meter** is displayed beneath the pie chart and represents the student's overall performance. It shows a percentage that reflects how well or poorly the student has performed during the simulation:
 
 - **Low Risk (Green):** Indicates good performance (lower percentage of interactions with phishing emails).
-- **High Risk (Red):** Indicates poor performance (higher percentage of interactions with phishing emails).
+- **Mid Risk (Green):** Indicates mildly risky performance (middle percentage of interactions with phishing emails).
+- **High Risk (Red):** Indicates very risky performance (higher percentage of interactions with phishing emails).
 
 The risk meter will visually increase or decrease based on the student's performance, helping them easily identify their risk level.
 
