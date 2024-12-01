@@ -11,6 +11,7 @@ The following steps outline how students interact with the Phisecure system duri
 
 3. **Analyze Phishing Email Feedback:**
    - Students review the feedback for each phishing email they interacted with, including red flags and areas for improvement.
+   - For detailed information on what students can expect to see on the dashboard, visit the [Student Dashboard](./student-dashboard).
 
 4. **Improve Phishing Detection Skills:**
    - Based on feedback, students work on improving their performance and reducing their risk level.
