@@ -1,3 +1,5 @@
+Authors- Dylan Via
+
 # Student Dashboard
 
 The Student Dashboard provides an overview of the student's performance during simulated phishing attacks. It helps the student track their progress and areas for improvement, showcasing key metrics and feedback on their responses.
