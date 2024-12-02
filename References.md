@@ -1,4 +1,4 @@
-**Authors:** Joshua Freeman
+**Authors:** Joshua Freeman, Ethan Barnes
 ***
 
 Irwin, L. (2023, June 19). 51 must-know phishing statistics for 2023: It governance. IT Governance UK Blog. 
