@@ -1,5 +1,4 @@
-(EDITED BY: HUNTER POLLOCK
-Login Screen
+**Author(s):** Hunter Pollock
 
 Users are given a login screen to log into their account. This includes inputting their username and password. They must input their correct credentials and role to login to their account.
 
