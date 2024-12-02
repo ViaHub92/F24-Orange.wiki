@@ -11,6 +11,10 @@
 
      See [[Login|Login]]
 
+3. I do not see anything on the page body.
+
+    Try clicking the Home link in the header of the page.
+
 
 ## Student User
 ## Instructor User
