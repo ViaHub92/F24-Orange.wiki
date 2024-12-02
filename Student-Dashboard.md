@@ -37,6 +37,9 @@ The risk meter will visually increase or decrease based on the student's perform
 
 This section provides detailed feedback for each phishing email the student has interacted with. It is designed to give students an understanding of how well they detected the phishing attempts and where they might have missed red flags.
 
+![Feedback](https://github.com/user-attachments/assets/1ee39a14-962a-4d87-976f-46c172f317bb)
+
+
 ### 2.1 Phishing Email List
 
 - **Interactions:** Interactions recorded from the monitoring period for the email sent to the student. Opened, Link Clicked, Replied.
