@@ -3,6 +3,8 @@
 
 The **Phisecure Questionnaire** is the initial step for students to create their profiles within the Phisecure system. By filling out this questionnaire, a student profile is generated, allowing the program to assign tags to the student. These tags are crucial for sending personalized phishing templates that are tailored to the student's profile, increasing the realism and effectiveness of the simulation.
 
+![Questionnaire](https://github.com/user-attachments/assets/b726e615-b4a9-418d-8739-a2aaf3a7d0f3)
+
 ## 1. Purpose of the Questionnaire
 
 The questionnaire collects essential information about the student to create a profile with specific tags. These tags help the system match appropriate phishing templates to the student’s behavior, interests, or other relevant traits. This personalized approach ensures the phishing simulation is as relevant and challenging as possible.
