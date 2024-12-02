@@ -1,4 +1,4 @@
-Admin Page
+**Author(s):** Hunter Pollock
 
 Admins manage the site and ensure everything is going accordingly. They have their own page for this. This includes:
 * The ability to manage users, including adding, removing, and listing accounts
