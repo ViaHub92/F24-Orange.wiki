@@ -1,4 +1,4 @@
-Authors- Dylan Via
+**Authors:** Dylan Via
 
 # Student Dashboard
 
