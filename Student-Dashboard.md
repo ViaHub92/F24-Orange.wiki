@@ -4,9 +4,12 @@
 
 The Student Dashboard provides an overview of the student's performance during simulated phishing attacks. It helps the student track their progress and areas for improvement, showcasing key metrics and feedback on their responses.
 
+
 ## 1. Overall Performance
 
 At the top of the page, students will find a summary of their performance in the form of a pie chart and a risk meter:
+
+![Performance Summary](https://github.com/user-attachments/assets/6c3ce9e7-c635-447e-b1bd-bf4991e548f5)
 
 ### 1.1 Pie Chart
 
