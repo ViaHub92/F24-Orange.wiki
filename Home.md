@@ -13,26 +13,17 @@ With innovative concepts such as peer-to-peer phishing, detailed analytics, and 
 
 Table of Contents-
 
-[[Account Creation|Account Creation]]
-
-[[Admin Page|Admin Page]]
-
-[[Glossary & Definitions|Glossary & Definitions]]
-
-[[Inbox|Inbox]]
-
-[[Instructor Dashboard|Instructor Dashboard]]
-
-[[Login|Login]]
-
-[[Peer Phishing|Peer Phishing]]
-
-[[Process|Process]]
-
-[[Interface|Interface]]
-
-[[Task|Task]]
-
-[[References|References]]
-
-[[Student Dashboard|Student Dashboard]]
+- [Home](#home)
+- [Account Creation](#account-creation)
+- [Admin Page](#admin-page)
+- [Glossary & Definitions](#glossary--definitions)
+- [Inbox](#inbox)
+- [Instructor Dashboard](#instructor-dashboard)
+- [Interface](#interface)
+- [Login](#login)
+- [Peer Phishing](#peer-phishing)
+- [Phisecure Questionnaire](#phisecure-questionnaire)
+- [Process](#process)
+- [References](#references)
+- [Student Dashboard](#student-dashboard)
+- [Task](#task)
