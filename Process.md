@@ -7,7 +7,7 @@ The following steps outline how students interact with the Phisecure system duri
 
 2. **Fill out the Questionnaire:**
    - Students answer the questions on the questionnaire to so the program can create their student profile
-   - For detailed information on what students can expect to see on the questionnaire, visit the [Instructor Dashboard](./instructor-dashboard).
+   - For detailed information on what students can expect to see on the questionnaire, visit the [Instructor Dashboard](./phisecure-questionnaire).
 2. **View Overall Performance:**
    - Students navigate to their dashboard to review their performance in the phishing simulation.
    - For detailed information on what students can expect to see on the dashboard, visit the [Student Dashboard](./student-dashboard).
