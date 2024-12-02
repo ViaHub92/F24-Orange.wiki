@@ -1,4 +1,4 @@
-EDITED BY HUNTER POLLOCK
+**Author(s):** Hunter Pollock
 
 Create Account Page
 All users of Phisecure will first start by signing up for the service in the account creation page. at the top of the website. This will lead them to the account creation page
