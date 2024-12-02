@@ -1,3 +1,5 @@
+**Authors:** Ralph Anthony Mpanu-Mpanu
+
 # **Peer Phishing**
 The Simulated Peer Phishing Attack feature enables students to engage in phishing simulations by targeting their peers. Students can create custom phishing templates, send simulated emails, and receive detailed feedback on the effectiveness of their attacks. This interactive feature fosters creativity and deepens students' understanding of phishing techniques.
 
