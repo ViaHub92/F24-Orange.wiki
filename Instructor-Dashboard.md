@@ -1,4 +1,6 @@
 **Authors:** Joshua Freeman
+
+
 **Instructor Dashboard**
 The Instructor Dashboard is a core feature of Phisecure designed to empower educators with tools to effectively manage and monitor phishing simulation activities for students. It provides a centralized interface for instructors to assess student performance, customize phishing simulations, and enhance cybersecurity learning outcomes.
 
