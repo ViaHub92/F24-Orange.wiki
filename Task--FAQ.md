@@ -22,4 +22,16 @@
 
 ## Student User
 
+1. Fill out questionnaire 
+ 
+     See [[Phisecure Questionnaire|Phisecure Questionnaire]
+
+2. Check inbox for emails
+     
+     See [[Inbox|Inbox]]
+
+3. Review performance at Student Dashboard
+
+     See [[Student Dashboard|Student Dashboard]] 
+
 ## Instructor User
