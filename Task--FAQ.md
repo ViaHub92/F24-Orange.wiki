@@ -24,7 +24,7 @@
 
 1. Fill out questionnaire 
  
-     See [[Phisecure Questionnaire|Phisecure Questionnaire]
+     See [[Phisecure Questionnaire|Phisecure Questionnaire]]
 
 2. Check inbox for emails
      
