@@ -35,3 +35,13 @@
      See [[Student Dashboard|Student Dashboard]] 
 
 ## Instructor User
+
+1. Create Course or Delete course
+
+2. Send phishing attack to a student in their course
+
+3. Review students detailed reports from phishing attacks
+
+4. Leave feedback on selected report
+
+     See [[Instructor Dashboard|Instructor Dashboard]]
