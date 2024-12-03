@@ -1,4 +1,4 @@
-**Author(s):** Ethan Barnes
+**Author(s):** Ethan Barnes & Dylan Via
 # Task Page
 ## General Tasks
 1. I want to create an account.
